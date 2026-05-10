@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Edit Profile</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            CAMPUS EVENTS
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="create-event.html">
+                Create
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- FORM -->
+
+    <div class="form-container">
+
+        <h1>Edit Profile</h1>
+
+        <!-- IMPORTANT -->
+
+        <form id="editForm">
+
+            <input type="text"
+                   class="input-box"
+                   placeholder="Full Name"
+                   required>
+
+            <input type="email"
+                   class="input-box"
+                   placeholder="Email"
+                   required>
+
+            <input type="text"
+                   class="input-box"
+                   placeholder="Department"
+                   required>
+            
+            <!-- PROFILE PICTURE -->
+
+             <label for="profile-image"
+            class="custom-upload">
+
+             Upload Profile Picture
+
+            </label>
+
+             <input type="file"
+             id="profile-image"
+             accept="image/*"
+             hidden>
+
+             <p id="profile-file-name">
+             </p>       
+
+            <button type="submit"
+                    class="btn">
+
+                Save Changes
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- POPUP -->
+
+    <div id="popup" class="popup">
+
+        ✅ Profile Updated Successfully!
+
+    </div>
+
+    <!-- SCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

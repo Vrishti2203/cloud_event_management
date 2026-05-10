@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Event Report</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            CAMPUS EVENTS
+        </div>
+
+        <div class="nav-links">
+
+            <a href="dashboard.html">Dashboard</a>
+            <a href="event.html">Create</a>
+            <a href="report.html">Reports</a>
+            <a href="profile.html">Profile</a>
+
+        </div>
+
+    </div>
+
+    <!-- REPORT FORM -->
+
+
+    <div class="form-container">
+
+        <h1>Submit Event Report</h1>
+
+        
+
+            <!-- EVENT NAME -->
+
+            <form id="reportForm">
+
+            <input type="text"
+                   class="input-box"
+                   placeholder="Event Name"
+                   required>
+
+            <!-- DATE -->
+
+            <input type="date"
+                   class="input-box"
+                   required>
+
+            <!-- PARTICIPANTS -->
+
+            <input type="number"
+                   class="input-box"
+                   placeholder="Number of Participants"
+                   required>
+
+            <!-- SUMMARY -->
+
+            <textarea class="input-box"
+                      placeholder="Event Summary"
+                      required></textarea>
+
+            <!-- FILE UPLOAD -->
+
+            <label for="report-file"
+                   class="custom-upload">
+
+                📄 Upload Report File
+
+            </label>
+
+            <input type="file"
+                   id="report-file"
+                   hidden
+                   required>
+
+            <!-- FILE NAME -->
+
+            <p id="file-name">
+                No file selected
+            </p>
+
+            <!-- BUTTON -->
+
+            <button type="submit"
+                    class="btn">
+
+                Submit Report
+
+            </button>
+
+            </form>
+
+    </div>
+
+    <!-- POPUP -->
+
+    <div id="popup"
+         class="popup">
+
+         Report Submitted Successfully!
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

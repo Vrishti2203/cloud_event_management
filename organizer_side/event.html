@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Create Event</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <div class="navbar">
+
+        <div class="logo">
+            CAMPUS EVENTS
+        </div>
+
+        <div class="nav-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="event.html">Create</a>
+            <a href="report.html">Reports</a>
+            <a href="profile.html">Profile</a>
+        </div>
+
+    </div>
+
+    <!-- FORM -->
+
+    <div class="form-container">
+
+        <h1>Create New Event</h1>
+
+        <form id="eventForm">
+
+            <input type="text"
+                   id="eventName"
+                   class="input-box"
+                   placeholder="Event Name"
+                   required>
+
+            <input type="text"
+                   id="description"
+                   class="input-box"
+                   placeholder="Description"
+                   required>
+
+            <input type="date"
+                   id="date"
+                   class="input-box"
+                   required>
+
+            <input type="text"
+                   id="venue"
+                   class="input-box"
+                   placeholder="Venue"
+                   required>
+
+            <!-- CUSTOM FILE UPLOAD -->
+
+            <label for="event-image"
+                   class="custom-upload">
+
+                 Upload Event Picture
+
+            </label>
+
+            <input type="file"
+                   id="event-image"
+                   accept="image/*"
+                   hidden
+                   required>
+
+            <!-- IMAGE NAME -->
+
+            <p id="file-name">
+                No image selected
+            </p>
+
+            <!-- BUTTON -->
+
+            <button type="submit"
+                    class="btn">
+
+                Create Event
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- POPUP -->
+
+    <div id="popup" class="popup">
+
+         Event Created Successfully!
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

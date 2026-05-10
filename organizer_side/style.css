@@ -1,0 +1,307 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color:#0B0F1A;
+    color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background-color:#111827;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    margin-left:25px;
+    font-size:15px;
+}
+
+.nav-links a:hover{
+    color:#4DA6FF;
+}
+
+/* DASHBOARD SECTION */
+
+.dashboard{
+    text-align:center;
+    margin-top:60px;
+}
+
+.dashboard h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.dashboard p{
+    color:#9CA3AF;
+}
+
+/* CARDS */
+
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+}
+
+.card{
+    background-color:#1F2937;
+    padding:30px;
+    width:220px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.card h2{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#D1D5DB;
+}
+
+/* FORM */
+
+.form-container{
+    width:400px;
+    margin:60px auto;
+}
+
+.form-container h1{
+    margin-bottom:30px;
+}
+
+.input-box{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:10px;
+    background-color:#1F2937;
+    color:white;
+
+     font-size:16px;
+    font-family:'Poppins', sans-serif;
+}
+
+.input-box::placeholder{
+    color:#9CA3AF;
+    font-size:16px;
+}
+
+/* BUTTON */
+
+.btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background-color:#4DA6FF;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+        font-family:'Poppins', sans-serif;
+        transition:0.3s;
+}
+
+.btn:hover{
+    background-color:#3399ff;
+}
+/* PROFILE */
+
+.profile-container{
+    width:400px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.profile-pic{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-bottom:20px;
+    border:3px solid #4DA6FF;
+}
+
+.profile-container h1{
+    margin-bottom:10px;
+}
+
+.profile-container p{
+    color:#9CA3AF;
+    margin-bottom:30px;
+}
+
+/* PROFILE CARD */
+
+.profile-card{
+    background-color:#1F2937;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:25px;
+}
+
+.info-row{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    color:white;
+}
+/*Custom Upload- event page*/
+
+.custom-upload{
+    display:block;
+    width:100%;
+    padding:15px;
+    background-color:#1F2937;
+    color:#9CA3AF;
+    border-radius:10px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+    margin-bottom:20px;
+
+     font-size:16px;
+    font-family:'Poppins', sans-serif;
+}
+
+.custom-upload:hover{
+    background-color:#374151;
+    color:white;
+}
+
+/* textarea*/
+textarea{
+    resize:none;
+}
+
+/* FILE NAME TEXT */
+
+#file-name{
+    text-align:center;
+    margin-bottom:20px;
+    color:#9CA3AF;
+    font-size:14px;
+}
+
+/* POPUP MESSAGE */
+
+.popup{
+    position:fixed;
+    top:30px;
+    right:30px;
+
+    background-color:#10B981;
+    color:white;
+
+    padding:15px 25px;
+    border-radius:10px;
+
+    font-size:16px;
+    font-weight:500;
+
+    display:none;
+
+    box-shadow:0 0 20px rgba(16,185,129,0.3);
+
+    animation:slideIn 0.3s ease;
+}
+
+/* POPUP ANIMATION */
+
+@keyframes slideIn{
+
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* TEXTAREA FIX */
+
+textarea.input-box{
+    height:120px;
+    resize:none;
+}
+
+/* INPUT FOCUS EFFECT */
+
+.input-box:focus{
+    outline:none;
+    border:1px solid #4DA6FF;
+}
+
+/* BUTTON HOVER EFFECT */
+
+.btn:hover{
+    background-color:#3399ff;
+    transform:scale(1.02);
+}
+
+/* CARD HOVER */
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:0.3s;
+}
+
+/* SMOOTH TRANSITIONS */
+
+.card,
+.btn,
+.custom-upload,
+.input-box{
+    transition:0.3s;
+}
+
+
+
+/* POPUP */
+
+.popup{
+
+    position:fixed;
+
+    top:30px;
+    right:30px;
+
+    background-color:#10B981;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    display:none;
+
+    box-shadow:0 0 20px rgba(16,185,129,0.3);
+
+}
